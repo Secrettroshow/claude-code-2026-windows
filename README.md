@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_claude-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Claude Code is Anthropic's coding agent that runs in the terminal. Version 2.1.358 shipped on 24 December 2026, the Windows install is one PowerShell command, and the tool works inside whatever folder you open. It reads the files it needs, proposes edits, runs shell commands after you approve them and keeps going until the task is finished or it needs an answer.
@@ -27,7 +27,7 @@ On Windows the native installer is the supported route; the project README marks
 ![Claude Code reading project files and reporting line counts during the same session](screenshots/claude-code-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_claude-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -137,7 +137,7 @@ Use the download button on this page — it opens the Claude Code 2026 2.1.358 o
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_claude-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
