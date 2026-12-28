@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Claude Code 2026 logo" width="96"></p>
 <h1 align="center">Claude Code 2026</h1>
 <p align="center">Anthropic's terminal coding agent for Windows: reads the repo, edits files, runs commands with approval and handles git, with MCP, hooks and subagents</p>
-<p align="center"><b>Claude Code 2026 2.1.358 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Claude Code 2026 2.1.358 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2.1.358-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,33 +22,34 @@ On Windows the native installer is the supported route; the project README marks
 
 ## Screenshots
 
-![Claude Code terminal session starting a test coverage task in Windows Terminal](screenshots/cc_prompt.jpg)
+![Claude Code terminal session starting a test coverage task in Windows Terminal](screenshots/claude-code-2026-1.jpg)
 
-![Claude Code reading project files and reporting line counts during the same session](screenshots/cc_session.jpg)
+![Claude Code reading project files and reporting line counts during the same session](screenshots/claude-code-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Terminal agent loop:** Runs in the folder you launch it from: reads files, greps the tree, applies edits and runs commands in a loop. Anything that changes the system goes through an approval prompt unless a permission rule allows it.
-
 - **Project memory:** CLAUDE.md files at the repository root and in subfolders carry build commands, conventions and review rules into the session, and /memory edits them from inside the CLI.
-
 - **Permissions and sandbox:** Allow, ask or deny rules per tool with project settings in .claude/settings.json. Sandbox mode limits file writes and network access when the agent runs unattended.
-
 - **MCP servers:** Model Context Protocol clients are added from the /mcp command or a settings file, so issue trackers, databases and browser sessions appear as tools the agent can call.
-
 - **Hooks and subagents:** Shell hooks fire before or after tool calls for formatting, linting and logging. Subagents do wide searches in their own context window so the main session stays readable.
-
 - **Git workflow:** Reads diffs, stages and commits, creates branches and drafts pull requests. Commit message style comes from CLAUDE.md when the repository sets one.
-
 - **Headless mode:** claude -p runs a single prompt and exits, with plain text, JSON or streaming JSON output, which is the form used in PowerShell scripts and CI jobs.
-
 - **Plugins:** Official plugins from the claude-plugins-official repository bundle slash commands, subagents and hooks, enabled per project from the /plugin menu.
 
-## How it works
+## What's new in 2.1.358
+
+- **Terminal agent loop**
+- **Project memory**
+- **Permissions and sandbox**
+- **MCP servers**
+
+## How to install
 
 1. Open the download page from the button above for the Windows x64 package, or use the install script listed in the setup section.
 2. In PowerShell run irm https://claude.ai/install.ps1 | iex as your user account. The native installer puts claude in %USERPROFILE%\.local\bin and updates it from there.
@@ -136,6 +139,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: claude code 2026 · claude code 2026 free download · claude code 2026 full version · claude code 2026 offline installer · claude code 2026 windows 11 · claude code 2026 windows 10 · claude code 2026 setup · claude code 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
