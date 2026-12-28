@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Claude Code 2026 logo" width="96"></p>
 <h1 align="center">Claude Code 2026</h1>
 <p align="center">Anthropic's terminal coding agent for Windows: reads the repo, edits files, runs commands with approval and handles git, with MCP, hooks and subagents</p>
+<p align="center"><b>Claude Code 2026 2.1.358 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -119,6 +120,14 @@ Yes. Set ANTHROPIC_API_KEY in the environment or run claude setup-token for a lo
 A markdown file with instructions the agent reads at every session start: build commands, code style, review rules. /init writes a first draft from what it finds in the repository.
 
 </details>
+
+<details>
+<summary>Where can I download Claude Code 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Claude Code 2026 2.1.358 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: claude code 2026 free download, claude code 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
