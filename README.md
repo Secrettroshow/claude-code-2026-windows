@@ -32,7 +32,6 @@ On Windows the native installer is the supported route; the project README marks
 
 ## Features
 
-
 - **Terminal agent loop:** Runs in the folder you launch it from: reads files, greps the tree, applies edits and runs commands in a loop. Anything that changes the system goes through an approval prompt unless a permission rule allows it.
 - **Project memory:** CLAUDE.md files at the repository root and in subfolders carry build commands, conventions and review rules into the session, and /memory edits them from inside the CLI.
 - **Permissions and sandbox:** Allow, ask or deny rules per tool with project settings in .claude/settings.json. Sandbox mode limits file writes and network access when the agent runs unattended.
@@ -131,7 +130,6 @@ Use the download button on this page — it opens the Claude Code 2026 2.1.358 o
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -139,9 +137,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_claude-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: claude code 2026 · claude code 2026 free download · claude code 2026 full version · claude code 2026 offline installer · claude code 2026 windows 11 · claude code 2026 windows 10 · claude code 2026 setup · claude code 2026 x64*
 
 ## Credits
 
